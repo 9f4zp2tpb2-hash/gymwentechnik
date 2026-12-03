@@ -4,5 +4,6 @@ Disallow: /intern.html
 Disallow: /gwtorgatool.html
 Disallow: /gwtchat.html
 Disallow: /suche.html
+Disallow: /inventar/
 
 Sitemap: https://gymwentechnik.de/sitemap.xml
